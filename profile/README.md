@@ -1,54 +1,25 @@
-<div align="center">
+# Welcome to Muxbite 👋
 
-<br/>
-
-# MUXBITE
-
-Independent AI Research · India
-
-<br/>
-
-</div>
+Building thoughtful software, developer tools, and open-source projects.
 
 ---
 
-We are building a proprietary AI model family and agent infrastructure from the ground up.  
-No wrappers. No shortcuts.
+### 🚀 What We Do
+- **Product Engineering:** Crafting reliable, scalable web and software solutions.
+- **Open Source:** Sharing tools, libraries, and experiments with the developer community.
+- **Innovation:** Exploring modern workflows, automation, and clean architecture.
 
 ---
 
-## Models
-
-| Model | Stage | Notes |
-|-------|-------|-------|
-| MB1 | Training | Instruction-tuned base model via QLoRA |
-| MB2 | Planned | Mid-tier reasoning |
-| MB3 | Planned | Frontier multimodal |
+### 📂 Featured Projects
+- **[Project Name](https://github.com/muxbite)** — *Coming soon! Check back for our upcoming public repositories.*
 
 ---
 
-## Products
-
-**MUXBITE X** — Flagship agentic product. In development.
-
----
-
-## Stack
-
-```
-Transformers · PyTorch · TRL · FastAPI · React · Firebase · Cloudflare Workers
-```
+### 🤝 Connect & Collaborate
+- **GitHub:** [@muxbite](https://github.com/muxbite)
+- **Issues & Discussions:** Feel free to open an issue or start a discussion in any of our public repositories.
 
 ---
 
-## Research Focus
-
-- Efficient fine-tuning at low compute
-- Multilingual instruction following
-- Agentic task execution
-
----
-
-<div align="center">
-<sub>Est. 2026 · Building something, for humans and aliens.</sub>
-</div>
+*More updates coming soon!*
